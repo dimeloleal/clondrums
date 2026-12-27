@@ -1,0 +1,10 @@
+Compilar (Windows: Visual Studio 2022, CMake y Git):
+  cmake -B build
+  cmake --build build --config Release
+Copia "Clondrums VST.vst3" (build\Clondrums_artefacts\Release\VST3) a C:\Program Files\Common Files\VST3
+
+Usar:
+1. Separa la percusion de la cancion (en FL Studio u otra herramienta) o usa el stem original.
+2. Carga el plugin como instrumento, pulsa "Cargar pista de percusion".
+3. Coloca la cancion al inicio del proyecto y dale play: el clon sigue la linea de tiempo.
+4. Arrastra un golpe (o el nombre del carril, para el loop) al DAW. Un clic cambia el golpe de grupo.
